@@ -1,0 +1,24 @@
+========================================
+       SYSTEM INFORMATION REPORT
+========================================
+Name: Prachi
+Roll Number: 2601010128
+Date: 4 Dec 2026
+
+----------- CPU INFORMATION -----------
+CPU Model: Intel(R) Core(TM) Ultra 5 225H
+Number of Cores: 14
+
+----------- MEMORY INFORMATION --------
+Total Memory: 7.5Gi
+Used Memory: 586Mi
+
+----------- TOP 3 PROCESSES -----------
+    PID COMMAND         %CPU
+     91 systemd-udevd    0.0
+   1523 bash             0.0
+   1520 Relay(1523)      0.0
+
+========================================
+Report generated successfully.
+========================================
